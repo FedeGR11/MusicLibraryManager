@@ -1,0 +1,22 @@
+Artista: Fede
+Álbumes:
+  - Álbum: nuevito (2025)
+    Canciones:
+      1- se (120s)
+      2- domingo (220s)
+  - Álbum: no tan (2023)
+    Canciones:
+      1- real (1s)
+      2- falso (2s)
+  - Álbum: rose (2021)
+    Canciones:
+      1- dale (154s)
+      2- dale2 (12s)
+  - Álbum: otro (2001)
+    Canciones:
+      1- re (12s)
+      2- si (23s)
+  - Álbum: prueba (2002)
+    Canciones:
+      1- fer (120s)
+      2- der (12s)

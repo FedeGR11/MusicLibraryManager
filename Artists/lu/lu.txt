@@ -1,0 +1,15 @@
+Artista: lu
+Álbumes:
+  - Álbum: uno (2002)
+    Canciones:
+      1- re (120s)
+      2- dols (120s)
+  - Álbum: mem (2050)
+    Canciones:
+      1- se (150s)
+      2- re (12s)
+      3- tu (56s)
+  - Álbum: Obito y sus friends (1999)
+    Canciones:
+      1- Morada me gru�o (120s)
+      2- Donde esta mi raton?? (180s)
